@@ -1,0 +1,17 @@
+{
+  "name": "cart-evershop-extension",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "tsc": "tsc",
+    "build": "tsc && mkdir -p dist/graphql/types/Cart && cp src/graphql/types/Cart/Cart.graphql dist/graphql/types/Cart/Cart.graphql",
+    "watch:graphql": "node watch-graphql.js",
+    "dev": "npm run build && concurrently \"npm run watch:graphql\" \"tsc --watch\""
+  },
+  "keywords": ["cart", "shopping-cart"],
+  "author": "",
+  "license": "ISC",
+  "description": "Shopping cart extension for EverShop"
+}

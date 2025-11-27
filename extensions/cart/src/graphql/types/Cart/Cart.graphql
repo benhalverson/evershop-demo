@@ -1,0 +1,22 @@
+type CartItem {
+  id: ID!
+  productId: ID!
+  productName: String!
+  productImage: String
+  quantity: Int!
+  price: Float!
+  subtotal: Float!
+}
+
+type Cart {
+  id: ID!
+  items: [CartItem!]!
+  itemCount: Int!
+  totalAmount: Float!
+  currency: String!
+}
+
+type Query {
+  cart: Cart
+  cartItem(id: ID!): CartItem
+}
